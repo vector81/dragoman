@@ -1,0 +1,5 @@
+# dragoman's server.py uses only the Python standard library.
+# This file exists for convention and as a place to pin tooling later.
+#
+# The graphify example (examples/graphify.py) needs:
+#   graphifyy
